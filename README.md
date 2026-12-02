@@ -12,8 +12,9 @@ and I'm building hands-on projects in these areas.
   policies, Python/Shell inspection scripts, traffic analysis with Wireshark / tcpdump / iperf3
 - **Software Engineering Intern @ China Mobile** – RBAC and enterprise-level data isolation
   across REST APIs and WebSocket, Java / Spring Boot, MySQL, Redis
-- **Final Year Project** – LSTM-Attention model for detecting anomalous blockchain
+- **Some Projects** – LSTM-Attention model for detecting anomalous blockchain
   transactions (reentrancy attacks, flash-loan exploits)
+  -Blockchain price forecasting...
 
 ## Skills
 
